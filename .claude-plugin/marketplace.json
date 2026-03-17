@@ -1,0 +1,45 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "krk808",
+  "description": "Production-ready Claude Code plugin — agents, skills, hooks, commands, and rules for agentic coding workflows",
+  "owner": {
+    "name": "gjalabadze"
+  },
+  "metadata": {
+    "description": "Production-ready Claude Code configurations for agentic coding workflows"
+  },
+  "plugins": [
+    {
+      "name": "krk808",
+      "source": "./",
+      "description": "Comprehensive Claude Code plugin — 14+ agents, 56+ skills, 33+ commands, and production-ready hooks for TDD, security scanning, code review, and continuous learning",
+      "version": "1.8.0",
+      "author": {
+        "name": "gjalabadze"
+      },
+      "license": "MIT",
+      "keywords": [
+        "agents",
+        "skills",
+        "hooks",
+        "commands",
+        "tdd",
+        "code-review",
+        "security",
+        "best-practices"
+      ],
+      "category": "workflow",
+      "tags": [
+        "agents",
+        "skills",
+        "hooks",
+        "commands",
+        "tdd",
+        "code-review",
+        "security",
+        "best-practices"
+      ],
+      "strict": false
+    }
+  ]
+}

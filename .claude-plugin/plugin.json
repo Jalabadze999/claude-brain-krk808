@@ -1,0 +1,22 @@
+{
+  "name": "krk808",
+  "version": "1.8.0",
+  "description": "Production-ready Claude Code plugin — agents, skills, hooks, commands, and rules for agentic coding workflows",
+  "author": {
+    "name": "gjalabadze"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "agents",
+    "skills",
+    "hooks",
+    "rules",
+    "tdd",
+    "code-review",
+    "security",
+    "workflow",
+    "automation",
+    "best-practices"
+  ]
+}
